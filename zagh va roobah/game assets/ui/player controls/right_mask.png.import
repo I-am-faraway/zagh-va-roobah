@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://dem6pbiwnsgjj"
+path="res://.godot/imported/right_mask.png-be26eddab31c796aed4756d67090003b.res"
+
+[deps]
+
+source_file="res://game assets/ui/player controls/right_mask.png"
+dest_files=["res://.godot/imported/right_mask.png-be26eddab31c796aed4756d67090003b.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

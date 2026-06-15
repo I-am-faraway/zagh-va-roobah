@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://c0wu5gy3vd6uo"]
+
+[ext_resource type="Script" uid="uid://buakclsgfpyp1" path="res://script/zagh.gd" id="1_es7fa"]
+[ext_resource type="Texture2D" uid="uid://dyik06paaafbc" path="res://game assets/3.png" id="2_6b6u5"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cut0m"]
+radius = 29.0
+height = 112.0
+
+[node name="Node2D" type="CharacterBody2D"]
+script = ExtResource("1_es7fa")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 8)
+scale = Vector2(0.233577, 0.233577)
+texture = ExtResource("2_6b6u5")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_cut0m")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.5

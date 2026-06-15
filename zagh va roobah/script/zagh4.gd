@@ -15,7 +15,7 @@ var max_height
 var dash_timer = 0.0
 var dash_cooldown_timer = 0.0
 
-enum State {fly , dash, death}
+enum State {fly , dash, death, hit}
 var state = State.fly
 
 var jump_speed = -325 * 2.3
@@ -52,6 +52,8 @@ func _physics_process(delta):
 			fly_state(delta)
 		State.dash:
 			dash_state(delta)
+		State.hit:
+			hit(delta)
 	move_and_slide()
 
 func fly_state(delta):
@@ -113,6 +115,17 @@ func _on_death():
 	death_animation()
 	state = State.death
 
+func hit(delta):
+	max_height = get_viewport_rect().size.y - 100
+	velocity.y = move_toward(velocity.y , 0 , 10)
+	velocity.x = move_toward(velocity.x , 300 * sign(velocity.x) , 50)
+	#apply gravity
+	if velocity.y < 450 * 1.7 and (max_height > global_position.y):
+		velocity.y += gravity * delta
+	else: velocity.y = move_toward(velocity.y , 0 , 50)
+	player_anim.animation = "Hit"
+	await player_anim.animation_finished
+	state = State.fly
 
 func hit_effect():
 	var effect_id = hiteffect.instantiate()
@@ -163,4 +176,5 @@ func _on_hit():
 	if GameManager.current_health <= 0:
 		_on_death()
 		return
+	state = State.hit
 	hit_effect()

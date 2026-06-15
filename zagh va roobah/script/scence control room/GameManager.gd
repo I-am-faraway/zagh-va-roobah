@@ -5,7 +5,7 @@ signal health_changed(current_health, max_health)
 var targt_scene_path
 var current_level: int = 1
 var unlocked_level: Array = [1]
-var max_health: int = 1
+var max_health: int = 100
 var current_health: int = max_health
 
 const SAVE_PATH = "user://SavedGame.json"

@@ -1,4 +1,4 @@
-[gd_scene load_steps=48 format=3 uid="uid://c0wu5gy3vd6uo"]
+[gd_scene load_steps=53 format=3 uid="uid://c0wu5gy3vd6uo"]
 
 [ext_resource type="Script" path="res://script/zagh4.gd" id="1_ltp8s"]
 [ext_resource type="Texture2D" uid="uid://xapaq6sm0xg4" path="res://game assets/zagh/b_dash/w220001.png" id="2_aedpv"]
@@ -45,6 +45,11 @@
 [ext_resource type="Texture2D" uid="uid://b641t8fwdi645" path="res://game assets/zagh/f_dash/234340007.png" id="33_hmvcu"]
 [ext_resource type="Texture2D" uid="uid://cycp652kucpxf" path="res://game assets/zagh/f_dash/234340008.png" id="34_7rp7t"]
 [ext_resource type="Texture2D" uid="uid://daolmrax76ru8" path="res://game assets/zagh/f_dash/234340009.png" id="35_2g2tp"]
+[ext_resource type="Texture2D" uid="uid://5hemfeskvqov" path="res://game assets/zagh/hit/0002.png" id="45_akj01"]
+[ext_resource type="Texture2D" uid="uid://c0qsusljatkdr" path="res://game assets/zagh/hit/0003.png" id="46_6mtwv"]
+[ext_resource type="Texture2D" uid="uid://d16vnjjra3f18" path="res://game assets/zagh/hit/0004.png" id="47_rrtc0"]
+[ext_resource type="Texture2D" uid="uid://h507aptver1a" path="res://game assets/zagh/hit/0005.png" id="48_vhupl"]
+[ext_resource type="Texture2D" uid="uid://dj83qsbec680l" path="res://game assets/zagh/hit/0006.png" id="49_a7g1q"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_es7fa"]
 animations = [{
@@ -202,6 +207,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("45_akj01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_6mtwv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_rrtc0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_vhupl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_a7g1q")
+}],
+"loop": false,
+"name": &"Hit",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("14_kawg5")
 }, {
 "duration": 1.0,
@@ -222,8 +247,8 @@ script = ExtResource("1_ltp8s")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.166165, 0.166165)
 sprite_frames = SubResource("SpriteFrames_es7fa")
-animation = &"F_dash"
-frame = 8
+animation = &"Hit"
+frame = 4
 frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]

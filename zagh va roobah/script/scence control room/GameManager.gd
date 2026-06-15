@@ -1,6 +1,7 @@
 extends Node
 
 signal health_changed(current_health, max_health)
+var camera_animation: AnimationPlayer
 
 var targt_scene_path
 var current_level: int = 1
@@ -48,7 +49,6 @@ func load_game():
 		if parsed:
 			unlocked_level = parsed["unlocked_level"]
 			current_level = parsed["current_level"]
-	
 
 func take_damage(amount: int = 1):
 	if current_health <= 0:
@@ -59,3 +59,7 @@ func take_damage(amount: int = 1):
 func reset_health():
 	current_health = max_health
 	emit_signal("health_changed", current_health, max_health)
+
+func camera_shake():
+	camera_animation = get_tree().root.find_child("camera animation", true, false)
+	camera_animation.play("camera_shake")

@@ -173,6 +173,7 @@ func change_animation(animation_input):
 
 func _on_hit():
 	GameManager.take_damage(1)
+	GameManager.camera_shake()
 	if GameManager.current_health <= 0:
 		_on_death()
 		return

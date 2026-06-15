@@ -1,9 +1,0 @@
-[gd_scene load_steps=2 format=3 uid="uid://dorplgvn0yno"]
-
-[ext_resource type="PackedScene" uid="uid://c0wu5gy3vd6uo" path="res://scenes/zagh.tscn" id="2_yenuc"]
-
-[node name="UxTest" type="Node2D"]
-
-[node name="Player" parent="." instance=ExtResource("2_yenuc")]
-position = Vector2(192, 60)
-scale = Vector2(2.5, 2.5)

@@ -1,7 +1,7 @@
 [gd_scene load_steps=11 format=3 uid="uid://bfgxnlr3tawj0"]
 
 [ext_resource type="Texture2D" uid="uid://d2gh74ia8xigl" path="res://game assets/moving objects/shahin/indicator/1.png" id="1_4p2k8"]
-[ext_resource type="Script" uid="uid://dd7ukkivo7qeq" path="res://script/shahin_indicator.gd" id="1_ff6s8"]
+[ext_resource type="Script" path="res://script/shahin_indicator.gd" id="1_ff6s8"]
 [ext_resource type="Texture2D" uid="uid://bk3vyelprah6g" path="res://game assets/moving objects/shahin/indicator/2.png" id="2_ff6s8"]
 [ext_resource type="Texture2D" uid="uid://b3b4gykfudekb" path="res://game assets/moving objects/shahin/indicator/3.png" id="3_f8eaf"]
 [ext_resource type="Texture2D" uid="uid://bs1pbe1hfv337" path="res://game assets/moving objects/shahin/indicator/4.png" id="4_yq8vo"]

@@ -36,15 +36,15 @@
 [ext_resource type="Texture2D" uid="uid://c40pib08dmph5" path="res://game assets/zagh/death/2/die 5/5550014.png" id="24_ecmi7"]
 [ext_resource type="Texture2D" uid="uid://cyu3uas7vvy2n" path="res://game assets/zagh/death/2/die 5/5550015.png" id="25_vogbv"]
 [ext_resource type="Texture2D" uid="uid://g55x1yx0h4hk" path="res://game assets/zagh/death/2/die 5/5550016.png" id="26_6b4bp"]
-[ext_resource type="Texture2D" uid="uid://qs0bmyskmag6" path="res://game assets/zagh/f_dash/234340001.png" id="27_78hrw"]
-[ext_resource type="Texture2D" uid="uid://xcavks6eu407" path="res://game assets/zagh/f_dash/234340002.png" id="28_qsqbu"]
-[ext_resource type="Texture2D" uid="uid://biemc01ssm4er" path="res://game assets/zagh/f_dash/234340003.png" id="29_0cteo"]
-[ext_resource type="Texture2D" uid="uid://b3r6412yk3w8x" path="res://game assets/zagh/f_dash/234340004.png" id="30_ai4h0"]
-[ext_resource type="Texture2D" uid="uid://bk1xefmr0xcky" path="res://game assets/zagh/f_dash/234340005.png" id="31_qqf1p"]
-[ext_resource type="Texture2D" uid="uid://bleqibeg6jqg1" path="res://game assets/zagh/f_dash/234340006.png" id="32_4v7w0"]
-[ext_resource type="Texture2D" uid="uid://b641t8fwdi645" path="res://game assets/zagh/f_dash/234340007.png" id="33_hmvcu"]
-[ext_resource type="Texture2D" uid="uid://cycp652kucpxf" path="res://game assets/zagh/f_dash/234340008.png" id="34_7rp7t"]
-[ext_resource type="Texture2D" uid="uid://daolmrax76ru8" path="res://game assets/zagh/f_dash/234340009.png" id="35_2g2tp"]
+[ext_resource type="Texture2D" uid="uid://8p88g5mn5b70" path="res://game assets/zagh/f_dash/1wrf3440001.png" id="27_eluku"]
+[ext_resource type="Texture2D" uid="uid://l7flol8iih58" path="res://game assets/zagh/f_dash/1wrf3440002.png" id="28_ofv86"]
+[ext_resource type="Texture2D" uid="uid://864y2ahitrwc" path="res://game assets/zagh/f_dash/1wrf3440003.png" id="29_0mhd4"]
+[ext_resource type="Texture2D" uid="uid://by1l4b1jkhxvr" path="res://game assets/zagh/f_dash/1wrf3440004.png" id="30_11ind"]
+[ext_resource type="Texture2D" uid="uid://dcegep437h1ic" path="res://game assets/zagh/f_dash/1wrf3440005.png" id="31_00vqx"]
+[ext_resource type="Texture2D" uid="uid://deyv1swdwyxyv" path="res://game assets/zagh/f_dash/1wrf3440006.png" id="32_0ipth"]
+[ext_resource type="Texture2D" uid="uid://50g4uloo4tsl" path="res://game assets/zagh/f_dash/1wrf3440007.png" id="33_crqlw"]
+[ext_resource type="Texture2D" uid="uid://dqsuddtmbop2w" path="res://game assets/zagh/f_dash/1wrf3440008.png" id="34_ssaw7"]
+[ext_resource type="Texture2D" uid="uid://d4h0kk68iv266" path="res://game assets/zagh/f_dash/1wrf3440009.png" id="35_aaysh"]
 [ext_resource type="Texture2D" uid="uid://5hemfeskvqov" path="res://game assets/zagh/hit/0002.png" id="45_akj01"]
 [ext_resource type="Texture2D" uid="uid://c0qsusljatkdr" path="res://game assets/zagh/hit/0003.png" id="46_6mtwv"]
 [ext_resource type="Texture2D" uid="uid://d16vnjjra3f18" path="res://game assets/zagh/hit/0004.png" id="47_rrtc0"]
@@ -140,31 +140,31 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("27_78hrw")
+"texture": ExtResource("27_eluku")
 }, {
 "duration": 1.0,
-"texture": ExtResource("28_qsqbu")
+"texture": ExtResource("28_ofv86")
 }, {
 "duration": 1.0,
-"texture": ExtResource("29_0cteo")
+"texture": ExtResource("29_0mhd4")
 }, {
 "duration": 1.0,
-"texture": ExtResource("30_ai4h0")
+"texture": ExtResource("30_11ind")
 }, {
 "duration": 1.0,
-"texture": ExtResource("31_qqf1p")
+"texture": ExtResource("31_00vqx")
 }, {
 "duration": 1.0,
-"texture": ExtResource("32_4v7w0")
+"texture": ExtResource("32_0ipth")
 }, {
 "duration": 1.0,
-"texture": ExtResource("33_hmvcu")
+"texture": ExtResource("33_crqlw")
 }, {
 "duration": 1.0,
-"texture": ExtResource("34_7rp7t")
+"texture": ExtResource("34_ssaw7")
 }, {
 "duration": 1.0,
-"texture": ExtResource("35_2g2tp")
+"texture": ExtResource("35_aaysh")
 }],
 "loop": false,
 "name": &"F_dash",
@@ -247,8 +247,8 @@ script = ExtResource("1_ltp8s")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.166165, 0.166165)
 sprite_frames = SubResource("SpriteFrames_es7fa")
-animation = &"Hit"
-frame = 4
+animation = &"F_dash"
+frame = 8
 frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]

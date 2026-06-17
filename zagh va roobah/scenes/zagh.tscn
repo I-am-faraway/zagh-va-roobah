@@ -1,4 +1,4 @@
-[gd_scene load_steps=53 format=3 uid="uid://c0wu5gy3vd6uo"]
+[gd_scene load_steps=63 format=3 uid="uid://c0wu5gy3vd6uo"]
 
 [ext_resource type="Script" path="res://script/zagh4.gd" id="1_ltp8s"]
 [ext_resource type="Texture2D" uid="uid://xapaq6sm0xg4" path="res://game assets/zagh/b_dash/w220001.png" id="2_aedpv"]
@@ -50,6 +50,15 @@
 [ext_resource type="Texture2D" uid="uid://d16vnjjra3f18" path="res://game assets/zagh/hit/0004.png" id="47_rrtc0"]
 [ext_resource type="Texture2D" uid="uid://h507aptver1a" path="res://game assets/zagh/hit/0005.png" id="48_vhupl"]
 [ext_resource type="Texture2D" uid="uid://dj83qsbec680l" path="res://game assets/zagh/hit/0006.png" id="49_a7g1q"]
+[ext_resource type="Texture2D" uid="uid://cuwpjp34hwsu6" path="res://game assets/effects/zagh/shild/SHILD/frame0000.png" id="51_j7j1q"]
+[ext_resource type="Texture2D" uid="uid://c5eoygosevdvd" path="res://game assets/effects/zagh/shild/SHILD/frame0001.png" id="52_1x4dn"]
+[ext_resource type="Texture2D" uid="uid://fbr5koltgujs" path="res://game assets/effects/zagh/shild/SHILD/frame0002.png" id="53_t4n8u"]
+[ext_resource type="Texture2D" uid="uid://c55emxfa6tu44" path="res://game assets/effects/zagh/shild/SHILD 2/frame0000.png" id="54_v045v"]
+[ext_resource type="Texture2D" uid="uid://dsbteq3p4r8uu" path="res://game assets/effects/zagh/shild/SHILD 2/frame0001.png" id="55_em57c"]
+[ext_resource type="Texture2D" uid="uid://8r0np25u2ke" path="res://game assets/effects/zagh/shild/SHILD 2/frame0002.png" id="56_6ya0g"]
+[ext_resource type="Texture2D" uid="uid://bhi40gjjo3341" path="res://game assets/effects/zagh/shild/SHILD 2/frame0003.png" id="57_fsdl3"]
+[ext_resource type="Texture2D" uid="uid://caxx17jkve1fx" path="res://game assets/effects/zagh/shild/SHILD 2/frame0004.png" id="58_aofcd"]
+[ext_resource type="Texture2D" uid="uid://cack5w71hvkxv" path="res://game assets/effects/zagh/shild/SHILD 2/frame0005.png" id="59_gg6aa"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_es7fa"]
 animations = [{
@@ -241,6 +250,46 @@ animations = [{
 radius = 15.0
 height = 38.0
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_4a3qi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("51_j7j1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_1x4dn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_t4n8u")
+}],
+"loop": true,
+"name": &"shield",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("54_v045v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_em57c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_6ya0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_fsdl3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_aofcd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_gg6aa")
+}],
+"loop": true,
+"name": &"shield2",
+"speed": 12.0
+}]
+
 [node name="Player" type="CharacterBody2D"]
 script = ExtResource("1_ltp8s")
 
@@ -255,3 +304,10 @@ frame_progress = 1.0
 position = Vector2(1, 1)
 rotation = 1.5708
 shape = SubResource("CapsuleShape2D_cut0m")
+
+[node name="shield" type="AnimatedSprite2D" parent="."]
+position = Vector2(3, 1)
+scale = Vector2(0.164, 0.166154)
+sprite_frames = SubResource("SpriteFrames_4a3qi")
+animation = &"shield"
+autoplay = "shield"

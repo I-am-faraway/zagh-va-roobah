@@ -1,12 +1,11 @@
 extends Node
 
 signal health_changed(current_health, max_health)
-var camera_animation: AnimationPlayer
-
+var camera
 var targt_scene_path
 var current_level: int = 1
 var unlocked_level: Array = [1]
-var max_health: int = 5
+var max_health: int = 3
 var current_health: int = max_health
 
 const SAVE_PATH = "user://SavedGame.json"
@@ -60,6 +59,16 @@ func reset_health():
 	current_health = max_health
 	emit_signal("health_changed", current_health, max_health)
 
-func camera_shake():
-	camera_animation = get_tree().root.find_child("camera animation", true, false)
-	camera_animation.play("camera_shake")
+func camera_shake(duration: float, strength: float):
+	camera = get_tree().get_first_node_in_group("camera")
+	var original_pos = camera.position
+	var elapsed = 0.0
+	while elapsed < duration:
+		var offset = Vector2(
+		randf_range(-strength, strength),
+		randf_range(-strength, strength)
+		)
+		camera.position = original_pos + offset
+		elapsed += get_process_delta_time()
+		await get_tree().process_frame
+	camera.position = original_pos

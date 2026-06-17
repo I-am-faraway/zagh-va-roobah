@@ -1,6 +1,6 @@
 extends Area2D
 
-@onready var player = get_tree().get_root().find_child("Player", true, false)
+@onready var player = $"../../Player"
 @onready var effect_point = self.find_child("EffectPoint")
 @onready var effect = preload("res://scenes/tree_effect.tscn")
 var rotation_point: Marker2D
@@ -12,9 +12,9 @@ func _ready():
 	body_entered.connect(_on_body_entered)
 
 func _on_body_entered(body: CharacterBody2D):
-	if body == player :
-		body.call("_on_hit")
+	if body == player and not (player.is_dead or player.invincible):
 		leaf_effect()
+		player._on_hit()
 
 func leaf_effect():
 	rot.play("rot")

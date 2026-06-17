@@ -14,6 +14,7 @@ var max_height
 
 var dash_timer = 0.0
 var dash_cooldown_timer = 0.0
+var invincible = false
 
 enum State {fly , dash, death, hit}
 var state = State.fly
@@ -113,7 +114,20 @@ func _on_death():
 	is_dead = true
 	change_animation("Death")
 	death_animation()
+	camera_zoom()
 	state = State.death
+	await get_tree().create_timer(4).timeout
+	GameManager.camera_shake(0.4, 50.0)
+
+func camera_zoom():
+	var camera: Camera2D = get_tree().get_first_node_in_group("camera")
+	var max_pos = Vector2(1920, 1080)
+	var min_pos = Vector2(0, 0)
+	var target_pos = global_position.clamp(min_pos, max_pos)
+	var tween = create_tween()
+	tween.set_parallel(true)
+	tween.tween_property(camera, "position", target_pos, 1).set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_QUINT)
+	tween.tween_property(camera, "zoom", Vector2(1.5, 1.5), 1).set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_QUINT)
 
 func hit(delta):
 	max_height = get_viewport_rect().size.y - 100
@@ -172,10 +186,21 @@ func change_animation(animation_input):
 	player_anim.frame = 0
 
 func _on_hit():
+	if invincible or is_dead:
+		return
+	invinciblity()
 	GameManager.take_damage(1)
-	GameManager.camera_shake()
 	if GameManager.current_health <= 0:
 		_on_death()
+		GameManager.camera_shake(0.2, 25.0)
 		return
+	GameManager.camera_shake(0.2, 5.0)
 	state = State.hit
 	hit_effect()
+
+func invinciblity():
+	invincible = true
+	$CollisionShape2D.call_deferred("set_disabled", true)
+	await get_tree().create_timer(2).timeout
+	$CollisionShape2D.call_deferred("set_disabled" , false)
+	invincible = false

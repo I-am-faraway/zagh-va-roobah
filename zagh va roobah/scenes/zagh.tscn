@@ -1,4 +1,4 @@
-[gd_scene load_steps=63 format=3 uid="uid://c0wu5gy3vd6uo"]
+[gd_scene load_steps=56 format=3 uid="uid://c0wu5gy3vd6uo"]
 
 [ext_resource type="Script" path="res://script/zagh4.gd" id="1_ltp8s"]
 [ext_resource type="Texture2D" uid="uid://xapaq6sm0xg4" path="res://game assets/zagh/b_dash/w220001.png" id="2_aedpv"]
@@ -36,29 +36,20 @@
 [ext_resource type="Texture2D" uid="uid://c40pib08dmph5" path="res://game assets/zagh/death/2/die 5/5550014.png" id="24_ecmi7"]
 [ext_resource type="Texture2D" uid="uid://cyu3uas7vvy2n" path="res://game assets/zagh/death/2/die 5/5550015.png" id="25_vogbv"]
 [ext_resource type="Texture2D" uid="uid://g55x1yx0h4hk" path="res://game assets/zagh/death/2/die 5/5550016.png" id="26_6b4bp"]
-[ext_resource type="Texture2D" uid="uid://8p88g5mn5b70" path="res://game assets/zagh/f_dash/1wrf3440001.png" id="27_eluku"]
-[ext_resource type="Texture2D" uid="uid://l7flol8iih58" path="res://game assets/zagh/f_dash/1wrf3440002.png" id="28_ofv86"]
-[ext_resource type="Texture2D" uid="uid://864y2ahitrwc" path="res://game assets/zagh/f_dash/1wrf3440003.png" id="29_0mhd4"]
-[ext_resource type="Texture2D" uid="uid://by1l4b1jkhxvr" path="res://game assets/zagh/f_dash/1wrf3440004.png" id="30_11ind"]
-[ext_resource type="Texture2D" uid="uid://dcegep437h1ic" path="res://game assets/zagh/f_dash/1wrf3440005.png" id="31_00vqx"]
-[ext_resource type="Texture2D" uid="uid://deyv1swdwyxyv" path="res://game assets/zagh/f_dash/1wrf3440006.png" id="32_0ipth"]
-[ext_resource type="Texture2D" uid="uid://50g4uloo4tsl" path="res://game assets/zagh/f_dash/1wrf3440007.png" id="33_crqlw"]
-[ext_resource type="Texture2D" uid="uid://dqsuddtmbop2w" path="res://game assets/zagh/f_dash/1wrf3440008.png" id="34_ssaw7"]
-[ext_resource type="Texture2D" uid="uid://d4h0kk68iv266" path="res://game assets/zagh/f_dash/1wrf3440009.png" id="35_aaysh"]
-[ext_resource type="Texture2D" uid="uid://5hemfeskvqov" path="res://game assets/zagh/hit/0002.png" id="45_akj01"]
-[ext_resource type="Texture2D" uid="uid://c0qsusljatkdr" path="res://game assets/zagh/hit/0003.png" id="46_6mtwv"]
-[ext_resource type="Texture2D" uid="uid://d16vnjjra3f18" path="res://game assets/zagh/hit/0004.png" id="47_rrtc0"]
-[ext_resource type="Texture2D" uid="uid://h507aptver1a" path="res://game assets/zagh/hit/0005.png" id="48_vhupl"]
-[ext_resource type="Texture2D" uid="uid://dj83qsbec680l" path="res://game assets/zagh/hit/0006.png" id="49_a7g1q"]
-[ext_resource type="Texture2D" uid="uid://cuwpjp34hwsu6" path="res://game assets/effects/zagh/shild/SHILD/frame0000.png" id="51_j7j1q"]
-[ext_resource type="Texture2D" uid="uid://c5eoygosevdvd" path="res://game assets/effects/zagh/shild/SHILD/frame0001.png" id="52_1x4dn"]
-[ext_resource type="Texture2D" uid="uid://fbr5koltgujs" path="res://game assets/effects/zagh/shild/SHILD/frame0002.png" id="53_t4n8u"]
-[ext_resource type="Texture2D" uid="uid://c55emxfa6tu44" path="res://game assets/effects/zagh/shild/SHILD 2/frame0000.png" id="54_v045v"]
-[ext_resource type="Texture2D" uid="uid://dsbteq3p4r8uu" path="res://game assets/effects/zagh/shild/SHILD 2/frame0001.png" id="55_em57c"]
-[ext_resource type="Texture2D" uid="uid://8r0np25u2ke" path="res://game assets/effects/zagh/shild/SHILD 2/frame0002.png" id="56_6ya0g"]
-[ext_resource type="Texture2D" uid="uid://bhi40gjjo3341" path="res://game assets/effects/zagh/shild/SHILD 2/frame0003.png" id="57_fsdl3"]
-[ext_resource type="Texture2D" uid="uid://caxx17jkve1fx" path="res://game assets/effects/zagh/shild/SHILD 2/frame0004.png" id="58_aofcd"]
-[ext_resource type="Texture2D" uid="uid://cack5w71hvkxv" path="res://game assets/effects/zagh/shild/SHILD 2/frame0005.png" id="59_gg6aa"]
+[ext_resource type="Texture2D" uid="uid://dwabl10h53ps4" path="res://game assets/zagh/f_dash/3/234340001.png" id="27_gg88d"]
+[ext_resource type="Texture2D" uid="uid://qhootf6mitdc" path="res://game assets/zagh/f_dash/3/234340002.png" id="28_rilrf"]
+[ext_resource type="Texture2D" uid="uid://dwjhbhbr3f3si" path="res://game assets/zagh/f_dash/3/234340003.png" id="29_6u6dp"]
+[ext_resource type="Texture2D" uid="uid://dpf4a1hc45p7j" path="res://game assets/zagh/f_dash/3/234340004.png" id="30_2rcqt"]
+[ext_resource type="Texture2D" uid="uid://df15opnsejrw0" path="res://game assets/zagh/f_dash/3/234340005.png" id="31_0o7cm"]
+[ext_resource type="Texture2D" uid="uid://dwyg4m04y2yqr" path="res://game assets/zagh/f_dash/3/234340006.png" id="32_10h2r"]
+[ext_resource type="Texture2D" uid="uid://bunhlgsn4puds" path="res://game assets/zagh/f_dash/3/234340007.png" id="33_nfy0m"]
+[ext_resource type="Texture2D" uid="uid://3cd02ykdvxj4" path="res://game assets/zagh/f_dash/3/234340008.png" id="34_mnug5"]
+[ext_resource type="Texture2D" uid="uid://c4d4cmihndlx7" path="res://game assets/zagh/f_dash/3/234340009.png" id="35_2f2oe"]
+[ext_resource type="Texture2D" uid="uid://c18a77shr0xrv" path="res://game assets/zagh/hit/4454760002.png" id="45_1uysc"]
+[ext_resource type="Texture2D" uid="uid://dmo2uqbobapl" path="res://game assets/zagh/hit/4454760003.png" id="46_bqttl"]
+[ext_resource type="Texture2D" uid="uid://ihqlrfi62y8b" path="res://game assets/zagh/hit/4454760004.png" id="47_2f23o"]
+[ext_resource type="Texture2D" uid="uid://bcm7wmh2c30li" path="res://game assets/zagh/hit/4454760005.png" id="48_ned0l"]
+[ext_resource type="Texture2D" uid="uid://canif3ief3fa" path="res://game assets/zagh/hit/4454760006.png" id="49_1gr4n"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_es7fa"]
 animations = [{
@@ -149,31 +140,31 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("27_eluku")
+"texture": ExtResource("27_gg88d")
 }, {
 "duration": 1.0,
-"texture": ExtResource("28_ofv86")
+"texture": ExtResource("28_rilrf")
 }, {
 "duration": 1.0,
-"texture": ExtResource("29_0mhd4")
+"texture": ExtResource("29_6u6dp")
 }, {
 "duration": 1.0,
-"texture": ExtResource("30_11ind")
+"texture": ExtResource("30_2rcqt")
 }, {
 "duration": 1.0,
-"texture": ExtResource("31_00vqx")
+"texture": ExtResource("31_0o7cm")
 }, {
 "duration": 1.0,
-"texture": ExtResource("32_0ipth")
+"texture": ExtResource("32_10h2r")
 }, {
 "duration": 1.0,
-"texture": ExtResource("33_crqlw")
+"texture": ExtResource("33_nfy0m")
 }, {
 "duration": 1.0,
-"texture": ExtResource("34_ssaw7")
+"texture": ExtResource("34_mnug5")
 }, {
 "duration": 1.0,
-"texture": ExtResource("35_aaysh")
+"texture": ExtResource("35_2f2oe")
 }],
 "loop": false,
 "name": &"F_dash",
@@ -216,19 +207,19 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("45_akj01")
+"texture": ExtResource("45_1uysc")
 }, {
 "duration": 1.0,
-"texture": ExtResource("46_6mtwv")
+"texture": ExtResource("46_bqttl")
 }, {
 "duration": 1.0,
-"texture": ExtResource("47_rrtc0")
+"texture": ExtResource("47_2f23o")
 }, {
 "duration": 1.0,
-"texture": ExtResource("48_vhupl")
+"texture": ExtResource("48_ned0l")
 }, {
 "duration": 1.0,
-"texture": ExtResource("49_a7g1q")
+"texture": ExtResource("49_1gr4n")
 }],
 "loop": false,
 "name": &"Hit",
@@ -250,45 +241,42 @@ animations = [{
 radius = 15.0
 height = 38.0
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_4a3qi"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("51_j7j1q")
-}, {
-"duration": 1.0,
-"texture": ExtResource("52_1x4dn")
-}, {
-"duration": 1.0,
-"texture": ExtResource("53_t4n8u")
-}],
-"loop": true,
-"name": &"shield",
-"speed": 12.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("54_v045v")
-}, {
-"duration": 1.0,
-"texture": ExtResource("55_em57c")
-}, {
-"duration": 1.0,
-"texture": ExtResource("56_6ya0g")
-}, {
-"duration": 1.0,
-"texture": ExtResource("57_fsdl3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("58_aofcd")
-}, {
-"duration": 1.0,
-"texture": ExtResource("59_gg6aa")
-}],
-"loop": true,
-"name": &"shield2",
-"speed": 12.0
-}]
+[sub_resource type="Animation" id="Animation_ut4l8"]
+resource_name = "InvincibleAnim"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667, 0.433333, 0.6, 0.766667, 0.933333, 1.13333, 1.4, 1.7, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0.168627), Color(1, 1, 1, 1), Color(1, 1, 1, 0.168627), Color(1, 1, 1, 1), Color(1, 1, 1, 0.168627), Color(1, 1, 1, 1), Color(1, 1, 1, 0.168627), Color(1, 1, 1, 1), Color(1, 1, 1, 0.462745), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_d6ra8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yso43"]
+_data = {
+"InvincibleAnim": SubResource("Animation_ut4l8"),
+"RESET": SubResource("Animation_d6ra8")
+}
 
 [node name="Player" type="CharacterBody2D"]
 script = ExtResource("1_ltp8s")
@@ -305,9 +293,7 @@ position = Vector2(1, 1)
 rotation = 1.5708
 shape = SubResource("CapsuleShape2D_cut0m")
 
-[node name="shield" type="AnimatedSprite2D" parent="."]
-position = Vector2(3, 1)
-scale = Vector2(0.164, 0.166154)
-sprite_frames = SubResource("SpriteFrames_4a3qi")
-animation = &"shield"
-autoplay = "shield"
+[node name="InvincibleAnim" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_yso43")
+}

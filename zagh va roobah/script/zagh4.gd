@@ -2,6 +2,8 @@ extends CharacterBody2D
 
 @onready var player_anim: AnimatedSprite2D = $AnimatedSprite2D
 @onready var dash_effect_signal: Node2D = $"../dash_effect2"
+@onready var shield: AnimatedSprite2D = $shield
+
 const hiteffect: PackedScene = preload("res://game assets/effects/zagh/hit_effect/hit_effect.tscn")
 var is_dead = false
 
@@ -32,6 +34,7 @@ var death_fall = false
 signal death
 
 func _ready():
+	shield.hide()
 	z_index = 0
 	player_anim.animation = "Idle"
 	change_animation("Idle")
@@ -195,6 +198,7 @@ func _on_hit():
 		GameManager.camera_shake(0.2, 25.0)
 		return
 	GameManager.camera_shake(0.2, 5.0)
+	shield.show()
 	state = State.hit
 	hit_effect()
 
@@ -204,3 +208,4 @@ func invinciblity():
 	await get_tree().create_timer(2).timeout
 	$CollisionShape2D.call_deferred("set_disabled" , false)
 	invincible = false
+	shield.hide()

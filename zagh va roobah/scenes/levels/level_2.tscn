@@ -791,6 +791,9 @@ libraries = {
 "": SubResource("AnimationLibrary_daiq8")
 }
 
+[node name="Camera2D" type="Camera2D" parent="." groups=["camera"]]
+position = Vector2(960, 540)
+
 [connection signal="pressed" from="CanvasGroup/fly touch inpuut" to="CanvasGroup/fly touch inpuut" method="_on_pressed"]
 [connection signal="released" from="CanvasGroup/fly touch inpuut" to="CanvasGroup/fly touch inpuut" method="_on_released"]
 [connection signal="pressed" from="CanvasGroup/dash touch input" to="CanvasGroup/dash touch input" method="_on_pressed"]

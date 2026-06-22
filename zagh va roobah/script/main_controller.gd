@@ -9,7 +9,6 @@ func _ready():
 	pause_button.visible = true
 	pause_panel.visible = false
 
-
 func _on_pause_button_pressed():
 	pause_game()
 

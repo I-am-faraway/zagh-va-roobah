@@ -1,4 +1,4 @@
-[gd_scene load_steps=42 format=3 uid="uid://bne04yoygq7ae"]
+[gd_scene load_steps=43 format=3 uid="uid://bne04yoygq7ae"]
 
 [ext_resource type="Script" path="res://script/main_controller.gd" id="1_daiq8"]
 [ext_resource type="Texture2D" uid="uid://c284ol5tviprw" path="res://game assets/bg/test.png" id="1_j5jx5"]
@@ -13,6 +13,7 @@
 [ext_resource type="Script" path="res://script/controls/left_touch_input.gd" id="14_7yos8"]
 [ext_resource type="PackedScene" uid="uid://hx5wftqd6r4c" path="res://scenes/heart.tscn" id="14_ff6ho"]
 [ext_resource type="Texture2D" uid="uid://cmoxeupgrmtuv" path="res://game assets/ui/player controls/right.png" id="15_5jxlq"]
+[ext_resource type="PackedScene" uid="uid://c3wa5og12lbu8" path="res://scenes/static objects/cheese.tscn" id="16_j24wl"]
 [ext_resource type="Theme" uid="uid://05x6ddfak4ae" path="res://themes/menu_theme.tres" id="17_5jxlq"]
 [ext_resource type="Script" path="res://script/controls/right_touch_input.gd" id="17_daiq8"]
 
@@ -670,8 +671,6 @@ libraries = {
 z_index = 5
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
 script = SubResource("GDScript_7mbro")
 heart_scene = ExtResource("14_ff6ho")
 hearts_container = NodePath("HBoxContainer")
@@ -772,6 +771,9 @@ libraries = {
 
 [node name="Camera2D" type="Camera2D" parent="." groups=["camera"]]
 position = Vector2(960, 540)
+
+[node name="Cheese" parent="." instance=ExtResource("16_j24wl")]
+position = Vector2(1476, 410)
 
 [connection signal="pressed" from="CanvasGroup/fly touch inpuut" to="CanvasGroup/fly touch inpuut" method="_on_pressed"]
 [connection signal="released" from="CanvasGroup/fly touch inpuut" to="CanvasGroup/fly touch inpuut" method="_on_released"]

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="zagh va roobah"
-run/main_scene="res://scenes/test.tscn"
+run/main_scene="res://scenes/tests/ui test.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
 boot_splash/bg_color=Color(0.21336, 0.1848, 0.28, 1)
 config/icon="res://game assets/ICON/IKON 2.png"

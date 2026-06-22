@@ -1,0 +1,65 @@
+[gd_scene load_steps=5 format=3 uid="uid://bmgt7rniwlwib"]
+
+[ext_resource type="Texture2D" uid="uid://bw3bg5gl5ffs7" path="res://game assets/bg/test_BW.png" id="1_hp1nj"]
+[ext_resource type="Script" path="res://script/ui test/texture_button.gd" id="2_c5rrn"]
+
+[sub_resource type="Gradient" id="Gradient_dujbx"]
+colors = PackedColorArray(0.37918, 0.37918, 0.37918, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_xaqp2"]
+gradient = SubResource("Gradient_dujbx")
+width = 1
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_hp1nj")
+expand_mode = 5
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureButton" type="TextureButton" parent="CenterContainer"]
+custom_minimum_size = Vector2(1000, 600)
+layout_mode = 2
+action_mode = 0
+texture_normal = SubResource("GradientTexture1D_xaqp2")
+stretch_mode = 0
+script = ExtResource("2_c5rrn")
+
+[node name="Label" type="Label" parent="CenterContainer/TextureButton"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -11.5
+offset_right = 0.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 61
+text = "Game Logo"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="CenterContainer/TextureButton" to="CenterContainer/TextureButton" method="_on_pressed"]

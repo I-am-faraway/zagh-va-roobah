@@ -15,8 +15,8 @@ func _ready():
 	center_on(0)
 
 func _input(event: InputEvent):
-	var max_x = get_viewport_rect().size.x / 2
-	var min_x = get_viewport_rect().size.x / 2 - (container.get_child_count() - 1) * spacing
+	var max_x = 0
+	var min_x = -(container.get_child_count() - 1) * spacing
 	if event is InputEventScreenTouch:
 		if event.pressed:
 			dragging = true
@@ -65,7 +65,7 @@ func snap_to_closest():
 	center_on(closest_index)
 
 func center_on(index: int):
-	var center_x = get_viewport_rect().size.x / 2
+	var center_x = 0
 	var target_x = center_x - index * spacing
 	create_tween()\
 		.tween_property(
@@ -74,7 +74,7 @@ func center_on(index: int):
 			target_x,
 			0.4
 		)\
-		.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUART)
+		.set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_QUART)
 
 func _process(_delta):
 	var center_x = get_viewport_rect().size.x / 2

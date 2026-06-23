@@ -15,7 +15,7 @@ func loop_tween():
 func _on_pressed():
 	var press_anim = create_tween()
 	var current_scale = scale
-	press_anim.tween_property(self, "scale", scale / 1.1, 0.2).set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_QUAD)
+	press_anim.tween_property(self, "scale", Vector2(0.98, 0.98), 0.2).set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_QUAD)
 	press_anim.tween_property(self, "scale", current_scale, 0.4).set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_QUAD)
 	press_anim.play()
 	loop_anim.stop()

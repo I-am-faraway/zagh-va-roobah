@@ -774,6 +774,19 @@ position = Vector2(960, 540)
 
 [node name="Cheese" parent="." instance=ExtResource("16_j24wl")]
 position = Vector2(1476, 410)
+scale = Vector2(0.542077, 0.542077)
+
+[node name="Cheese2" parent="." instance=ExtResource("16_j24wl")]
+position = Vector2(286, 152)
+scale = Vector2(0.542077, 0.542077)
+
+[node name="Cheese3" parent="." instance=ExtResource("16_j24wl")]
+position = Vector2(632, 383)
+scale = Vector2(0.542077, 0.542077)
+
+[node name="Cheese4" parent="." instance=ExtResource("16_j24wl")]
+position = Vector2(1485, 823)
+scale = Vector2(0.542077, 0.542077)
 
 [connection signal="pressed" from="CanvasGroup/fly touch inpuut" to="CanvasGroup/fly touch inpuut" method="_on_pressed"]
 [connection signal="released" from="CanvasGroup/fly touch inpuut" to="CanvasGroup/fly touch inpuut" method="_on_released"]

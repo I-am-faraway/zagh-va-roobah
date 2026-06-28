@@ -15,8 +15,8 @@ func _ready():
 	center_on(0)
 
 func _input(event: InputEvent):
-	var max_x = 0
-	var min_x = -(container.get_child_count() - 1) * spacing
+	var max_x = get_viewport_rect().size.x / 2
+	var min_x = get_viewport_rect().size.x / 2 - (container.get_child_count() - 1) * spacing
 	if event is InputEventScreenTouch:
 		if event.pressed:
 			dragging = true
@@ -25,7 +25,6 @@ func _input(event: InputEvent):
 				momentum_tween.kill()
 		else:
 			dragging = false
-			print(abs(velocity))
 			apply_momentum()
 	elif event is InputEventScreenDrag and dragging:
 		var delta = event.position.x - last_touch_x
@@ -51,7 +50,7 @@ func apply_momentum():
 	snap_to_closest()
 
 func snap_to_closest():
-	var center_x = get_viewport().size.x / 2
+	var center_x = get_viewport_rect().size.x / 2
 	var closest_index := 0
 	var closest_distance := INF
 	
@@ -65,7 +64,7 @@ func snap_to_closest():
 	center_on(closest_index)
 
 func center_on(index: int):
-	var center_x = 0
+	var center_x = get_viewport_rect().size.x / 2
 	var target_x = center_x - index * spacing
 	create_tween()\
 		.tween_property(

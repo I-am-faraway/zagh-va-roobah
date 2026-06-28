@@ -46,7 +46,7 @@ func _input(event: InputEvent):
 		container.position.x += delta
 		last_touch_x = event.position.x
 
-func _process(_delta):
+func _process(delta):
 	_update_scales()
 	if is_dragging:
 		return
@@ -57,7 +57,7 @@ func _process(_delta):
 		velocity = 0.0
 		return
 	
-	velocity *= FRICTION
+	velocity *= FRICTION * delta
 	container.position.x += velocity
 	
 	var bounded = _get_bounded_x(container.position.x)

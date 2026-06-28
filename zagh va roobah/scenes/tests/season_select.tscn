@@ -1,7 +1,11 @@
-[gd_scene load_steps=4 format=3 uid="uid://xe380dgmh3lc"]
+[gd_scene load_steps=8 format=3 uid="uid://xe380dgmh3lc"]
 
 [ext_resource type="Script" path="res://script/ui test/season_select3.gd" id="1_ssron"]
-[ext_resource type="Texture2D" uid="uid://kc5whiqb361t" path="res://game assets/ui/VHS/test.jpg" id="2_y7yn6"]
+[ext_resource type="PackedScene" uid="uid://dlhx1t478ctpo" path="res://scenes/tests/VHS's/vhs_00.tscn" id="2_cd2sq"]
+[ext_resource type="PackedScene" uid="uid://do5knys542ts0" path="res://scenes/tests/VHS's/vhs_01.tscn" id="3_2kuh4"]
+[ext_resource type="PackedScene" uid="uid://xhpq7ifiwfu4" path="res://scenes/tests/VHS's/vhs_02.tscn" id="4_xifmj"]
+[ext_resource type="PackedScene" uid="uid://cxfksex2yfrka" path="res://scenes/tests/VHS's/vhs_03.tscn" id="5_ewxaf"]
+[ext_resource type="PackedScene" uid="uid://ddo1irip63jg5" path="res://scenes/tests/VHS's/vhs_04.tscn" id="6_6ef81"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ysf41"]
 size = Vector2(396, 1081)
@@ -36,24 +40,19 @@ grow_vertical = 2
 [node name="VHSContainer" type="Node2D" parent="Control"]
 position = Vector2(1251, 0)
 
-[node name="VHS_00" type="Sprite2D" parent="Control/VHSContainer"]
-texture = ExtResource("2_y7yn6")
+[node name="VHS_00" parent="Control/VHSContainer" instance=ExtResource("2_cd2sq")]
 
-[node name="VHS_01" type="Sprite2D" parent="Control/VHSContainer"]
-position = Vector2(892, 0)
-texture = ExtResource("2_y7yn6")
+[node name="VHS_01" parent="Control/VHSContainer" instance=ExtResource("3_2kuh4")]
+position = Vector2(696, 0)
 
-[node name="VHS_02" type="Sprite2D" parent="Control/VHSContainer"]
-position = Vector2(1749, 0)
-texture = ExtResource("2_y7yn6")
+[node name="VHS_02" parent="Control/VHSContainer" instance=ExtResource("4_xifmj")]
+position = Vector2(1379, 0)
 
-[node name="VHS_03" type="Sprite2D" parent="Control/VHSContainer"]
-position = Vector2(2530, 0)
-texture = ExtResource("2_y7yn6")
+[node name="VHS_03" parent="Control/VHSContainer" instance=ExtResource("5_ewxaf")]
+position = Vector2(2039, 0)
 
-[node name="VHS_04" type="Sprite2D" parent="Control/VHSContainer"]
-position = Vector2(3316, 0)
-texture = ExtResource("2_y7yn6")
+[node name="VHS_04" parent="Control/VHSContainer" instance=ExtResource("6_6ef81")]
+position = Vector2(2710, 0)
 
 [node name="AreaL" type="Control" parent="."]
 layout_mode = 1

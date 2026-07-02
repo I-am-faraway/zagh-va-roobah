@@ -34,6 +34,7 @@ var death_fall = false
 signal death
 
 func _ready():
+	scale = Vector2(2.8 , 2.8)
 	z_index = 0
 	player_anim.animation = "Idle"
 	change_animation("Idle")

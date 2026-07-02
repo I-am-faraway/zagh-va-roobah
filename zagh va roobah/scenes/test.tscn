@@ -615,10 +615,11 @@ position = Vector2(205, 480)
 scale = Vector2(0.978327, 0.978327)
 
 [node name="Player" parent="." instance=ExtResource("2_bl13t")]
-position = Vector2(639, 897)
-scale = Vector2(3, 3)
+position = Vector2(1472, 554)
+scale = Vector2(2.8, 2.8)
 
 [node name="CanvasGroup" type="CanvasGroup" parent="."]
+visible = false
 z_index = 20
 
 [node name="fly touch inpuut" type="TouchScreenButton" parent="CanvasGroup"]

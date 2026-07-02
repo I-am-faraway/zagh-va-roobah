@@ -1,14 +1,46 @@
-[gd_scene load_steps=5 format=3 uid="uid://bmgt7rniwlwib"]
+[gd_scene load_steps=6 format=3 uid="uid://bmgt7rniwlwib"]
 
 [ext_resource type="Texture2D" uid="uid://bw3bg5gl5ffs7" path="res://game assets/bg/test_BW.png" id="1_hp1nj"]
-[ext_resource type="Script" path="res://script/ui test/texture_button.gd" id="2_c5rrn"]
 
-[sub_resource type="Gradient" id="Gradient_dujbx"]
-colors = PackedColorArray(0.37918, 0.37918, 0.37918, 1, 1, 1, 1, 1)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qk0oy"]
+size = Vector2(1112, 676)
 
-[sub_resource type="GradientTexture1D" id="GradientTexture1D_xaqp2"]
-gradient = SubResource("Gradient_dujbx")
-width = 1
+[sub_resource type="Animation" id="Animation_7620j"]
+resource_name = "Loop"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Area2D/ColorRect:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(-2, -2, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.95, 0.95), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_q0f2c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Area2D/ColorRect:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_aaull"]
+_data = {
+"Loop": SubResource("Animation_7620j"),
+"RESET": SubResource("Animation_q0f2c")
+}
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -30,36 +62,59 @@ expand_mode = 5
 
 [node name="CenterContainer" type="CenterContainer" parent="."]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TextureButton" type="TextureButton" parent="CenterContainer"]
-custom_minimum_size = Vector2(1000, 600)
-layout_mode = 2
-action_mode = 0
-texture_normal = SubResource("GradientTexture1D_xaqp2")
-stretch_mode = 0
-script = ExtResource("2_c5rrn")
+[node name="Node2D" type="Node2D" parent="CenterContainer"]
 
-[node name="Label" type="Label" parent="CenterContainer/TextureButton"]
+[node name="Area2D" type="Area2D" parent="CenterContainer/Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="CenterContainer/Node2D/Area2D"]
+layout_direction = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -300.0
+offset_right = 500.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(498, 300)
+size_flags_horizontal = 6
+size_flags_vertical = 4
+color = Color(0.344076, 0.344076, 0.344076, 1)
+
+[node name="Label" type="Label" parent="CenterContainer/Node2D/Area2D/ColorRect"]
+custom_minimum_size = Vector2(200, 100)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -0.5
-offset_top = -11.5
-offset_right = 0.5
-offset_bottom = 11.5
+offset_left = -100.0
+offset_top = -50.0
+offset_right = 100.0
+offset_bottom = 50.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 61
+theme_override_font_sizes/font_size = 96
 text = "Game Logo"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[connection signal="pressed" from="CenterContainer/TextureButton" to="CenterContainer/TextureButton" method="_on_pressed"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CenterContainer/Node2D/Area2D"]
+shape = SubResource("RectangleShape2D_qk0oy")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CenterContainer/Node2D"]
+libraries = {
+"": SubResource("AnimationLibrary_aaull")
+}

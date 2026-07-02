@@ -8,6 +8,7 @@ const SNAP_STRENGTH := 0.12
 const DRAG_SCALE := 0.4
 const SNAP_THRESHOLD := 2.0
 
+var current_index: int
 var velocity := 0.0
 var is_dragging := false
 var last_touch_x := 0.0
@@ -80,6 +81,7 @@ func _do_snap():
 	center_on(closest_index)
 
 func center_on(index: int):
+	current_index = index
 	var center_x = get_viewport_rect().size.x / 2.0
 	var target_x = center_x - index * SPACING
 	snap_tween = create_tween()

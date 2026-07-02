@@ -1,32 +1,35 @@
 extends Control
 
 @onready var container = $Control/VHSContainer
-var current_indx := 0
+var current_index := 0
 var spacing := 1000
-
+var is_snaping: bool = false
 func _ready():
 	for i in range(container.get_child_count()):
 		container.get_child(i).position.x = i * spacing
 
-func _on_areaL_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
+func _on_areaL_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	if event is InputEventScreenTouch and event.pressed:
-		current_indx = max(current_indx - 1, 0)
+		current_index = max(current_index - 1, 0)
 		apply_carousel()
 
-func _on_areaR_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
+func _on_areaR_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	if event is InputEventScreenTouch and event.pressed:
-		current_indx = min(current_indx + 1, container.get_child_count() - 1)
+		current_index = min(current_index + 1, container.get_child_count() - 1)
 		apply_carousel()
 
 func apply_carousel():
-	var center_x = 0
-	var target_x = center_x - current_indx * spacing
-	create_tween().tween_property(
+	is_snaping = true
+	var target_x = -current_index * spacing
+	var tween = create_tween()
+	tween.tween_property(
 		container,
 		"position:x",
 		target_x,
 		0.4
 	).set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_QUART)
+	await tween.finished
+	is_snaping = false
 
 func _process(_delta):
 	var center_x = get_viewport_rect().size.x / 2

@@ -1,0 +1,116 @@
+[gd_scene load_steps=14 format=3 uid="uid://d2bjc7qe48fsd"]
+
+[ext_resource type="Script" path="res://script/BG/parallax_test.gd" id="1_xqi86"]
+[ext_resource type="Texture2D" uid="uid://c0ggpjwky4rrn" path="res://game assets/bg/back/2.png" id="3_iu4ae"]
+[ext_resource type="Texture2D" uid="uid://bfmycxu5ugurr" path="res://game assets/bg/back/3.png" id="4_27e3u"]
+[ext_resource type="Texture2D" uid="uid://bq4y1v4iumdjf" path="res://game assets/bg/back/4.png" id="5_u543w"]
+[ext_resource type="Texture2D" uid="uid://cjaf3860ysw5i" path="res://game assets/bg/back/5.png" id="6_yyp1m"]
+[ext_resource type="Texture2D" uid="uid://vbqq7n6gbycf" path="res://game assets/bg/back/6.png" id="7_neu32"]
+[ext_resource type="Texture2D" uid="uid://bnwhiho0bsr6l" path="res://game assets/bg/back/7.png" id="8_ln2eo"]
+[ext_resource type="Texture2D" uid="uid://ftgsm6yl76io" path="res://game assets/bg/back/8.png" id="9_ilsac"]
+[ext_resource type="PackedScene" uid="uid://ntj0i4n4pfbn" path="res://game assets/effects/zagh/dash effect/dash_effect.tscn" id="10_axqkk"]
+[ext_resource type="Texture2D" uid="uid://8qlb7h3weogv" path="res://game assets/bg/back/9.png" id="10_b2uoy"]
+[ext_resource type="PackedScene" uid="uid://c0wu5gy3vd6uo" path="res://scenes/zagh.tscn" id="11_vhfmm"]
+
+[sub_resource type="Gradient" id="Gradient_wbksq"]
+offsets = PackedFloat32Array(0, 0.663866, 1)
+colors = PackedColorArray(0.619608, 0.772549, 0.917647, 1, 0.796078, 0.929412, 0.960784, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_vv55k"]
+gradient = SubResource("Gradient_wbksq")
+fill_to = Vector2(0, 1)
+
+[node name="ParallaxTest" type="Node2D"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+script = ExtResource("1_xqi86")
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_vv55k")
+
+[node name="ParallaxLayer1" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(5760, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer1"]
+texture = ExtResource("3_iu4ae")
+centered = false
+offset = Vector2(0, -400)
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(1.3, 1)
+motion_mirroring = Vector2(5760, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+texture = ExtResource("4_27e3u")
+centered = false
+offset = Vector2(0, -400)
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(1.6, 1)
+motion_mirroring = Vector2(5760, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
+texture = ExtResource("5_u543w")
+centered = false
+offset = Vector2(0, -400)
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(2, 1)
+motion_mirroring = Vector2(5760, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4"]
+texture = ExtResource("6_yyp1m")
+centered = false
+offset = Vector2(0, -400)
+
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(2.5, 1)
+motion_mirroring = Vector2(5760, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
+texture = ExtResource("7_neu32")
+centered = false
+offset = Vector2(0, -400)
+
+[node name="ParallaxLayer6" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(3, 1)
+motion_mirroring = Vector2(5760, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6"]
+texture = ExtResource("8_ln2eo")
+centered = false
+offset = Vector2(0, -400)
+
+[node name="ParallaxLayer7" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(3.5, 1)
+motion_mirroring = Vector2(5760, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer7"]
+texture = ExtResource("9_ilsac")
+centered = false
+offset = Vector2(0, -400)
+
+[node name="ParallaxLayer8" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(4, 1)
+motion_mirroring = Vector2(5760, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer8"]
+texture = ExtResource("10_b2uoy")
+centered = false
+offset = Vector2(0, -400)
+
+[node name="dash_effect2" parent="." instance=ExtResource("10_axqkk")]
+position = Vector2(205, 480)
+scale = Vector2(0.978327, 0.978327)
+
+[node name="Player" parent="." instance=ExtResource("11_vhfmm")]
+position = Vector2(1472, 554)
+scale = Vector2(2.8, 2.8)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0

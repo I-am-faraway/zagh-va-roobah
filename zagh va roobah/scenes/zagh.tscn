@@ -1,4 +1,4 @@
-[gd_scene load_steps=56 format=3 uid="uid://c0wu5gy3vd6uo"]
+[gd_scene load_steps=59 format=3 uid="uid://c0wu5gy3vd6uo"]
 
 [ext_resource type="Script" path="res://script/zagh4.gd" id="1_ltp8s"]
 [ext_resource type="Texture2D" uid="uid://xapaq6sm0xg4" path="res://game assets/zagh/b_dash/w220001.png" id="2_aedpv"]
@@ -23,7 +23,6 @@
 [ext_resource type="Texture2D" uid="uid://cn7vylvw0bjbv" path="res://game assets/zagh/jump 3/0009.png" id="13_qpvmh"]
 [ext_resource type="Texture2D" uid="uid://dok6ef4uivfmr" path="res://game assets/zagh/death/2/die 5/5550003.png" id="13_rosrn"]
 [ext_resource type="Texture2D" uid="uid://cdhreykwyqpqg" path="res://game assets/zagh/death/2/die 5/5550004.png" id="14_duhb0"]
-[ext_resource type="Texture2D" uid="uid://7hx6xvqqgxm4" path="res://game assets/zagh/Idle/Idle.png" id="14_kawg5"]
 [ext_resource type="Texture2D" uid="uid://doghxn0ptc4a6" path="res://game assets/zagh/death/2/die 5/5550005.png" id="15_hntiu"]
 [ext_resource type="Texture2D" uid="uid://baicft7xnr8km" path="res://game assets/zagh/death/2/die 5/5550006.png" id="16_i14h8"]
 [ext_resource type="Texture2D" uid="uid://cmhcbqu2unr8r" path="res://game assets/zagh/death/2/die 5/5550007.png" id="17_w06xo"]
@@ -50,6 +49,10 @@
 [ext_resource type="Texture2D" uid="uid://ihqlrfi62y8b" path="res://game assets/zagh/hit/4454760004.png" id="47_2f23o"]
 [ext_resource type="Texture2D" uid="uid://bcm7wmh2c30li" path="res://game assets/zagh/hit/4454760005.png" id="48_ned0l"]
 [ext_resource type="Texture2D" uid="uid://canif3ief3fa" path="res://game assets/zagh/hit/4454760006.png" id="49_1gr4n"]
+[ext_resource type="Texture2D" uid="uid://b3b7u5ipfhw4u" path="res://game assets/zagh/Idle/5687659680040.png" id="50_7o7ok"]
+[ext_resource type="Texture2D" uid="uid://ct18v7agib5rf" path="res://game assets/zagh/Idle/5687659680041.png" id="51_7bv5f"]
+[ext_resource type="Texture2D" uid="uid://df7qsyq3m6rt7" path="res://game assets/zagh/Idle/5687659680042.png" id="52_atmsc"]
+[ext_resource type="Texture2D" uid="uid://ddk3lcueyst7n" path="res://game assets/zagh/Idle/5687659680043.png" id="53_7lyfk"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_es7fa"]
 animations = [{
@@ -227,10 +230,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("14_kawg5")
+"texture": ExtResource("50_7o7ok")
 }, {
 "duration": 1.0,
-"texture": ExtResource("5_uc1o5")
+"texture": ExtResource("51_7bv5f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_atmsc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_7lyfk")
 }],
 "loop": false,
 "name": &"Idle",
@@ -284,9 +293,9 @@ script = ExtResource("1_ltp8s")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.166165, 0.166165)
 sprite_frames = SubResource("SpriteFrames_es7fa")
-animation = &"F_dash"
-frame = 8
-frame_progress = 1.0
+animation = &"Idle"
+frame = 3
+frame_progress = 0.56342
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(1, 1)

@@ -50,6 +50,10 @@ func load_game():
 			unlocked_level = parsed["unlocked_level"]
 			current_level = parsed["current_level"]
 
+func load_screen(next_level: String):
+	targt_scene_path = next_level
+	get_tree().change_scene_to_file("res://scenes/tests/loading_screen.tscn")
+
 func take_damage(amount: int = 1):
 	if current_health <= 0:
 		return

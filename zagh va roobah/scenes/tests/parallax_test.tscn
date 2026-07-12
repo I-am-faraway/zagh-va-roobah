@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://d2bjc7qe48fsd"]
+[gd_scene load_steps=26 format=3 uid="uid://d2bjc7qe48fsd"]
 
 [ext_resource type="Script" path="res://script/BG/parallax_test.gd" id="1_xqi86"]
 [ext_resource type="Texture2D" uid="uid://c0ggpjwky4rrn" path="res://game assets/bg/back/2.png" id="3_iu4ae"]
@@ -19,6 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://d3cyts75uqyvh" path="res://game assets/static objects/trees/5/61.png" id="15_gon5l"]
 [ext_resource type="Texture2D" uid="uid://bwj1l7ty38rwx" path="res://game assets/static objects/trees/5/62.png" id="16_iogq0"]
 [ext_resource type="Texture2D" uid="uid://cypwkuk1ykn50" path="res://game assets/static objects/trees/5/big.png" id="17_yw3r4"]
+[ext_resource type="PackedScene" uid="uid://c3wa5og12lbu8" path="res://scenes/static objects/cheese.tscn" id="18_chalt"]
 [ext_resource type="PackedScene" uid="uid://dre004hbrykj1" path="res://scenes/control room/control_ui.tscn" id="20_uvk0k"]
 
 [sub_resource type="Gradient" id="Gradient_wbksq"]
@@ -28,6 +29,12 @@ colors = PackedColorArray(0.619608, 0.772549, 0.917647, 1, 0.796078, 0.929412, 0
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_vv55k"]
 gradient = SubResource("Gradient_wbksq")
 fill_to = Vector2(0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4q5tv"]
+size = Vector2(373, 1095)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ypmfa"]
+size = Vector2(86, 1091)
 
 [node name="ParallaxTest" type="Control"]
 layout_mode = 3
@@ -102,7 +109,7 @@ motion_scale = Vector2(2.7, 1)
 motion_mirroring = Vector2(5760, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6"]
-position = Vector2(0, 1041)
+position = Vector2(0, 1057)
 texture = ExtResource("8_ln2eo")
 centered = false
 offset = Vector2(0, -400)
@@ -112,7 +119,7 @@ motion_scale = Vector2(2.9, 1)
 motion_mirroring = Vector2(5760, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer7"]
-position = Vector2(0, 1107)
+position = Vector2(0, 1159)
 texture = ExtResource("9_ilsac")
 centered = false
 offset = Vector2(0, -400)
@@ -163,6 +170,33 @@ texture = ExtResource("16_iogq0")
 position = Vector2(3754, 540)
 texture = ExtResource("17_yw3r4")
 
+[node name="Cheese" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(1854, 240)
+
+[node name="Cheese2" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(3108, 859)
+
+[node name="Cheese3" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(4411, 181)
+
+[node name="Cheese4" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(6611, 320)
+
+[node name="Cheese5" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(7316, 368)
+
+[node name="Cheese6" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(9799, 955)
+
+[node name="Cheese7" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(8897, 282)
+
+[node name="Cheese8" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(11775, 181)
+
+[node name="Cheese9" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
+position = Vector2(12677, 961)
+
 [node name="dash_effect2" parent="." instance=ExtResource("10_axqkk")]
 position = Vector2(205, 480)
 scale = Vector2(0.978327, 0.978327)
@@ -170,6 +204,16 @@ scale = Vector2(0.978327, 0.978327)
 [node name="Player" parent="." instance=ExtResource("11_vhfmm")]
 position = Vector2(1472, 554)
 scale = Vector2(2.8, 2.8)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-186, 537.5)
+shape = SubResource("RectangleShape2D_4q5tv")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1970, 535.5)
+shape = SubResource("RectangleShape2D_ypmfa")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 anchor_mode = 0

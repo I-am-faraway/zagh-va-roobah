@@ -26,6 +26,7 @@ func _process(_delta):
 			$CenterContainer/VBoxContainer/ProgressBar.value = progress[0] * 100.0
 		ResourceLoader.THREAD_LOAD_LOADED:
 			var game_scene = ResourceLoader.load_threaded_get(target_scene)
+			await get_tree().create_timer(1).timeout
 			get_tree().change_scene_to_packed(game_scene)
 		ResourceLoader.THREAD_LOAD_FAILED:
 			print(\"failed to load scene\")

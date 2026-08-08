@@ -49,10 +49,10 @@
 [ext_resource type="Texture2D" uid="uid://ihqlrfi62y8b" path="res://game assets/zagh/hit/4454760004.png" id="47_2f23o"]
 [ext_resource type="Texture2D" uid="uid://bcm7wmh2c30li" path="res://game assets/zagh/hit/4454760005.png" id="48_ned0l"]
 [ext_resource type="Texture2D" uid="uid://canif3ief3fa" path="res://game assets/zagh/hit/4454760006.png" id="49_1gr4n"]
-[ext_resource type="Texture2D" uid="uid://b3b7u5ipfhw4u" path="res://game assets/zagh/Idle/5687659680040.png" id="50_7o7ok"]
-[ext_resource type="Texture2D" uid="uid://ct18v7agib5rf" path="res://game assets/zagh/Idle/5687659680041.png" id="51_7bv5f"]
-[ext_resource type="Texture2D" uid="uid://df7qsyq3m6rt7" path="res://game assets/zagh/Idle/5687659680042.png" id="52_atmsc"]
-[ext_resource type="Texture2D" uid="uid://ddk3lcueyst7n" path="res://game assets/zagh/Idle/5687659680043.png" id="53_7lyfk"]
+[ext_resource type="Texture2D" uid="uid://ccj0liv8xhgb0" path="res://game assets/zagh/Idle/5687659680046.png" id="50_nlcs7"]
+[ext_resource type="Texture2D" uid="uid://b1sajawjk6ufd" path="res://game assets/zagh/Idle/5687659680047.png" id="51_xend5"]
+[ext_resource type="Texture2D" uid="uid://64u81abxojse" path="res://game assets/zagh/Idle/5687659680048.png" id="52_lteoa"]
+[ext_resource type="Texture2D" uid="uid://db7lr64kx8vk8" path="res://game assets/zagh/Idle/5687659680049.png" id="53_gxncs"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_es7fa"]
 animations = [{
@@ -230,16 +230,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("50_7o7ok")
+"texture": ExtResource("50_nlcs7")
 }, {
 "duration": 1.0,
-"texture": ExtResource("51_7bv5f")
+"texture": ExtResource("51_xend5")
 }, {
 "duration": 1.0,
-"texture": ExtResource("52_atmsc")
+"texture": ExtResource("52_lteoa")
 }, {
 "duration": 1.0,
-"texture": ExtResource("53_7lyfk")
+"texture": ExtResource("53_gxncs")
 }],
 "loop": false,
 "name": &"Idle",
@@ -295,7 +295,7 @@ scale = Vector2(0.166165, 0.166165)
 sprite_frames = SubResource("SpriteFrames_es7fa")
 animation = &"Idle"
 frame = 3
-frame_progress = 0.56342
+frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(1, 1)

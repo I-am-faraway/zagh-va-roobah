@@ -1,4 +1,4 @@
-[gd_scene load_steps=26 format=3 uid="uid://d2bjc7qe48fsd"]
+[gd_scene load_steps=35 format=3 uid="uid://d2bjc7qe48fsd"]
 
 [ext_resource type="Script" path="res://script/BG/parallax_test.gd" id="1_xqi86"]
 [ext_resource type="Texture2D" uid="uid://c0ggpjwky4rrn" path="res://game assets/bg/back/2.png" id="3_iu4ae"]
@@ -20,7 +20,16 @@
 [ext_resource type="Texture2D" uid="uid://bwj1l7ty38rwx" path="res://game assets/static objects/trees/5/62.png" id="16_iogq0"]
 [ext_resource type="Texture2D" uid="uid://cypwkuk1ykn50" path="res://game assets/static objects/trees/5/big.png" id="17_yw3r4"]
 [ext_resource type="PackedScene" uid="uid://c3wa5og12lbu8" path="res://scenes/static objects/cheese.tscn" id="18_chalt"]
+[ext_resource type="Texture2D" uid="uid://dl36b2sa1t15d" path="res://game assets/static objects/trees/6/8.png" id="19_j7la6"]
+[ext_resource type="Texture2D" uid="uid://blljasb462qcx" path="res://game assets/static objects/trees/6/11.png" id="20_534pi"]
 [ext_resource type="PackedScene" uid="uid://dre004hbrykj1" path="res://scenes/control room/control_ui.tscn" id="20_uvk0k"]
+[ext_resource type="Texture2D" uid="uid://toiwdq4wn8ya" path="res://game assets/static objects/trees/6/71.png" id="21_4ak7s"]
+[ext_resource type="Texture2D" uid="uid://dcramoxqbn3eb" path="res://game assets/static objects/trees/6/72.png" id="22_clhis"]
+[ext_resource type="Texture2D" uid="uid://dq85rom127cxy" path="res://game assets/static objects/trees/6/83.png" id="23_7tp1g"]
+[ext_resource type="Texture2D" uid="uid://d3grtf0mhdh82" path="res://game assets/static objects/trees/6/92.png" id="24_87gyq"]
+[ext_resource type="Texture2D" uid="uid://dq0l7ycxuiirq" path="res://game assets/static objects/trees/6/94.png" id="28_1ti1l"]
+[ext_resource type="Texture2D" uid="uid://c4eugn6fsp86j" path="res://game assets/static objects/trees/6/100.png" id="29_w4qij"]
+[ext_resource type="Texture2D" uid="uid://dde63m8yk18c7" path="res://game assets/static objects/trees/6/101.png" id="30_0fpnq"]
 
 [sub_resource type="Gradient" id="Gradient_wbksq"]
 offsets = PackedFloat32Array(0, 0.663866, 1)
@@ -136,7 +145,7 @@ offset = Vector2(0, -400)
 
 [node name="ParallaxLayer9" type="ParallaxLayer" parent="ParallaxBackground"]
 motion_scale = Vector2(3.5, 1)
-motion_mirroring = Vector2(13000, 0)
+motion_mirroring = Vector2(28000, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
 position = Vector2(13088, 791)
@@ -169,6 +178,30 @@ texture = ExtResource("16_iogq0")
 [node name="Sprite2D8" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
 position = Vector2(3754, 540)
 texture = ExtResource("17_yw3r4")
+
+[node name="8" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
+position = Vector2(16027.5, 553)
+texture = ExtResource("19_j7la6")
+
+[node name="11" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
+position = Vector2(19197.5, 739)
+texture = ExtResource("20_534pi")
+
+[node name="71" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
+position = Vector2(21697.5, 544)
+texture = ExtResource("21_4ak7s")
+
+[node name="72" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
+position = Vector2(23215.5, 544)
+texture = ExtResource("22_clhis")
+
+[node name="83" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
+position = Vector2(26783.5, 544)
+texture = ExtResource("23_7tp1g")
+
+[node name="92" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
+position = Vector2(24859.5, 527)
+texture = ExtResource("24_87gyq")
 
 [node name="Cheese" parent="ParallaxBackground/ParallaxLayer9" instance=ExtResource("18_chalt")]
 position = Vector2(1854, 240)
@@ -220,3 +253,15 @@ anchor_mode = 0
 
 [node name="Control" parent="." instance=ExtResource("20_uvk0k")]
 layout_mode = 1
+
+[node name="94" type="Sprite2D" parent="."]
+position = Vector2(25800.5, 527)
+texture = ExtResource("28_1ti1l")
+
+[node name="100" type="Sprite2D" parent="."]
+position = Vector2(27681.5, 536)
+texture = ExtResource("29_w4qij")
+
+[node name="101" type="Sprite2D" parent="."]
+position = Vector2(29207.5, 544)
+texture = ExtResource("30_0fpnq")
